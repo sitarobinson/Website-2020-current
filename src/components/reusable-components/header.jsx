@@ -58,8 +58,8 @@ export default function Header(props) {
       <HeroFlowers />
       <ThemeToggle />
       <Stack spacing="large">
-        <div className="profile-container flex-center">
-          <img className="header-img" src={props.imgdir} alt="Sita Robinson" />
+        <div className="profile-container flex-center" data-nosnippet>
+          <img className="header-img" src={props.imgdir} alt="" />
           <div className="text-content">
             <h1 className="header">{props.header}</h1>
             <p className="subheader">{props.subheader}</p>

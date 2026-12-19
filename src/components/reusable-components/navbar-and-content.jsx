@@ -45,22 +45,24 @@ export default function NavbarandContent(props) {
   return Style.it(
     styles,
     <div className="tabs">
-      <nav>
-        <ol className="tab-list" role="tablist">
-          {props.children.map((child) => {
-            const { label } = child.props;
+      <div data-nosnippet>
+        <nav>
+          <ol className="tab-list" role="tablist">
+            {props.children.map((child) => {
+              const { label } = child.props;
 
-            return (
-              <NavbarItem
-                activeTab={activeTab}
-                key={label}
-                label={label}
-                onClick={onClickTabItem}
-              />
-            );
-          })}
-        </ol>
-      </nav>
+              return (
+                <NavbarItem
+                  activeTab={activeTab}
+                  key={label}
+                  label={label}
+                  onClick={onClickTabItem}
+                />
+              );
+            })}
+          </ol>
+        </nav>
+      </div>
       <main className="tab-content">
         <Card>
           <Suspense fallback={activeChild?.props.fallback ?? <ContentSkeleton />}>
