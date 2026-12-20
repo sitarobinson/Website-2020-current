@@ -21,7 +21,7 @@ export const welcomeContent = [
       <WhiteCard>
         <p>
           I'm a Lead Software Engineer focused on React, with six years of
-          experience building web applications. For the past four years I've
+          experience building web applications. For the past four years, I've
           been at Booz Allen Hamilton working on Recreation.gov, the platform
           people use to discover and book campsites, permits, and tours across
           national parks and federal lands. I work mainly on the React frontend
@@ -40,7 +40,7 @@ export const welcomeContent = [
           native.
         </p>
         <p>
-          I'm looking for frontend roles, or fullstack roles where React or
+          I'm looking for frontend roles, or full-stack roles where React or
           Next.js and the user experience are the core of the work. Open to
           relocating.
         </p>
