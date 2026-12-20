@@ -24,9 +24,10 @@ export const welcomeContent = [
           experience building web applications. For the past four years I've
           been at Booz Allen Hamilton working on Recreation.gov, the platform
           people use to discover and book campsites, permits, and tours across
-          national parks and federal lands. I work mainly on the React
-          frontend and also take on smaller backend tickets in Go. Before that, I spent two years at Vanguard building the Java and
-          Spring APIs supporting their investment platform.
+          national parks and federal lands. I work mainly on the React frontend
+          and also take on smaller backend tickets in Go. Before that, I spent
+          two years at Vanguard building the Java and Spring APIs supporting
+          their investment platform.
         </p>
         <p>
           I hold a BS in Data Science with a CS minor from Drexel University and
@@ -40,7 +41,8 @@ export const welcomeContent = [
         </p>
         <p>
           I'm looking for frontend roles, or fullstack roles where React or
-          Next.js and the user experience are the core of the work. Open to relocating.
+          Next.js and the user experience are the core of the work. Open to
+          relocating.
         </p>
       </WhiteCard>
     ),
