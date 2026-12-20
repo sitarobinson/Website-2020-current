@@ -20,12 +20,12 @@ export const welcomeContent = [
     textcontent: (
       <WhiteCard>
         <p>
-          I'm a Lead Software Engineer who has spent six years building web
-          applications end to end, from React frontends to the APIs behind them.
-          For the past four years I've been at Booz Allen Hamilton working on
-          Recreation.gov, the platform people use to discover and book
-          campsites, permits, and tours across national parks and federal lands.
-          Before that, I spent two years at Vanguard building the Java and
+          I'm a Lead Software Engineer focused on React, with six years of
+          experience building web applications. For the past four years I've
+          been at Booz Allen Hamilton working on Recreation.gov, the platform
+          people use to discover and book campsites, permits, and tours across
+          national parks and federal lands. I work mainly on the React
+          frontend and also take on smaller backend tickets in Go. Before that, I spent two years at Vanguard building the Java and
           Spring APIs supporting their investment platform.
         </p>
         <p>
@@ -39,8 +39,8 @@ export const welcomeContent = [
           native.
         </p>
         <p>
-          Currently interested in opportunities in frontend development or
-          fullstack roles with a frontend tilt. Open to relocating.
+          I'm looking for frontend roles, or fullstack roles where React or
+          Next.js and the user experience are the core of the work. Open to relocating.
         </p>
       </WhiteCard>
     ),
@@ -55,7 +55,7 @@ export const welcomeContent = [
             groups={[
               {
                 label: "Languages",
-                skills: "HTML/CSS, SCSS, JavaScript, Typescript",
+                skills: "HTML/CSS, SCSS, JavaScript, TypeScript",
               },
               { label: "Frameworks", skills: "React.js, Next.js" },
               { label: "State & Data", skills: "Redux, TanStack Query" },
@@ -65,7 +65,7 @@ export const welcomeContent = [
           <SkillsCard
             category="Backend"
             groups={[
-              { label: "Languages", skills: "Java, Python" },
+              { label: "Languages", skills: "Java, Python, Go" },
               { label: "Frameworks", skills: "Spring Framework, Flask" },
               { label: "Databases", skills: "SQL, Firebase" },
               { label: "Build", skills: "Maven" },
